@@ -1,0 +1,283 @@
+/* ── Navbar (LIGHT THEME) ── */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  padding: 16px 0;
+  transition: background 0.3s, border-color 0.3s, padding 0.3s;
+  border-bottom: 1px solid transparent;
+}
+
+.navbar.scrolled {
+  background: rgba(255,255,255,0.96);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom-color: #e5e7eb;
+  padding: 10px 0;
+}
+
+.nav-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Logo */
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Syne', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #111827;
+  white-space: nowrap;
+  flex-shrink: 0;
+
+  img{
+    height: auto;
+    width: 200px;
+  }
+
+}
+
+.nav-logo strong {
+  color: #ff6b35;
+}
+
+/* Desktop links */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex: 1;
+}
+
+.nav-links a,
+.drop-btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #6b7280;
+  transition: color 0.2s, background 0.2s;
+  background: none;
+  white-space: nowrap;
+}
+
+.nav-links a:hover,
+.drop-btn:hover,
+.nav-links a.active,
+.drop-btn.active {
+  color: #111827;
+  background: rgba(0,0,0,0.05);
+}
+
+/* Dropdown */
+
+.dropdown {
+  position: relative;
+}
+
+.drop-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.drop-btn svg {
+  transition: transform 0.2s;
+}
+
+.drop-btn svg.rotated {
+  transform: rotate(180deg);
+}
+
+.drop-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  min-width: 185px;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+  animation: fadeIn 0.15s ease;
+}
+
+.drop-menu a {
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #6b7280;
+  display: block;
+  transition: color 0.2s, background 0.2s;
+}
+
+.drop-menu a:hover,
+.drop-menu a.active {
+  color: #ff6b35;
+  background: rgba(255,107,53,0.08);
+}
+
+/* Desktop actions */
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.btn-nav-ghost {
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #6b7280;
+  border: 1px solid #e5e7eb;
+  transition: all 0.2s;
+}
+
+.btn-nav-ghost:hover {
+  color: #111827;
+  border-color: #d1d5db;
+}
+
+.btn-nav-primary {
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  background: #ff6b35;
+  color: #ffffff;
+  transition: background 0.2s;
+}
+
+.btn-nav-primary:hover {
+  background: #e55a24;
+}
+
+/* User menu */
+
+.user-menu {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.btn-logout {
+  background: rgba(255,107,53,0.1);
+  color: #ff6b35;
+  padding: 7px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  transition: background 0.2s;
+}
+
+.btn-logout:hover {
+  background: rgba(255,107,53,0.2);
+}
+
+/* Hamburger */
+
+.hamburger {
+  display: none;
+  background: none;
+  color: #111827;
+  padding: 7px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  margin-left: auto;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.2s;
+}
+
+.hamburger:hover {
+  border-color: #d1d5db;
+}
+
+/* Mobile menu */
+
+.mobile-menu {
+  background: rgba(255,255,255,0.98);
+  backdrop-filter: blur(20px);
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  padding: 12px 24px 24px;
+  animation: fadeIn 0.15s ease;
+}
+
+.mobile-menu a {
+  padding: 14px 0;
+  border-bottom: 1px solid #f3f4f6;
+  font-size: 15px;
+  color: #374151;
+  transition: color 0.2s;
+}
+
+.mobile-menu a:hover {
+  color: #ff6b35;
+}
+
+.mobile-section-label {
+  padding: 14px 0 6px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #9ca3af;
+}
+
+.mobile-actions {
+  display: flex;
+  gap: 12px;
+  padding-top: 20px;
+}
+
+.mobile-actions a {
+  border-bottom: none;
+  flex: 1;
+  text-align: center;
+  padding: 12px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .nav-links,
+  .nav-actions {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+}
