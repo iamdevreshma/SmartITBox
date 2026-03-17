@@ -2,7 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
 import { toggleMobileMenu, closeMobileMenu, logout } from '../store';
-import { Menu, X, ChevronDown, Zap, LogOut, User } from 'lucide-react';
+import { Menu, X, ChevronDown,  LogOut, User } from 'lucide-react';
 import './Navbar.css';
 
 const companyLinks = [

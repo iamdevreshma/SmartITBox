@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Zap, MapPin, Phone, Mail, Send, ArrowRight } from 'lucide-react';
+import {  MapPin, Phone, Mail, Send, ArrowRight } from 'lucide-react';
 import './Footer.css';
 
 export default function Footer() {

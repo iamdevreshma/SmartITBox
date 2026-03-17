@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
-import { registerStart, registerSuccess, registerFailure, clearError } from '../store';
-import { Eye, EyeOff, Zap, ArrowRight, Mail, Lock, User, Building, CheckCircle } from 'lucide-react';
+import { registerStart, registerSuccess,  clearError } from '../store';
+import { Eye, EyeOff,  ArrowRight, Mail, Lock, User, Building, CheckCircle } from 'lucide-react';
 import './Auth.css';
 
 const industries = [
